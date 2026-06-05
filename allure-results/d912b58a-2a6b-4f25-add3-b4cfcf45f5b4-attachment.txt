@@ -1,0 +1,3 @@
+Running in beforeEach
+Promise { <pending> }
+Running in afterEach

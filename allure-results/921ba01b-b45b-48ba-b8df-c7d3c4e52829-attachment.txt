@@ -1,0 +1,5 @@
+No of links::2
+Privacy Policy
+/privacypolicy
+Cookie Policy
+/privacypolicy#cookiePolicy

@@ -1,0 +1,84 @@
+No of Items are : 83
+0 Afrikaans
+1 azərbaycan
+2 bosanski
+3 català
+4 Čeština
+5 Cymraeg
+6 Dansk
+7 Deutsch
+8 eesti
+9 English (United Kingdom)
+10 English (United States)
+11 Español (España)
+12 Español (Latinoamérica)
+13 euskara
+14 Filipino
+15 Français (Canada)
+16 Français (France)
+17 Gaeilge
+18 galego
+19 Hrvatski
+20 Indonesia
+21 isiZulu
+22 íslenska
+23 Italiano
+24 Kiswahili
+25 latviešu
+26 lietuvių
+27 magyar
+28 Melayu
+29 Nederlands
+30 norsk
+31 o‘zbek
+32 polski
+33 Português (Brasil)
+34 Português (Portugal)
+35 română
+36 shqip
+37 Slovenčina
+38 slovenščina
+39 srpski (latinica)
+40 Suomi
+41 Svenska
+42 Tiếng Việt
+43 Türkçe
+44 Ελληνικά
+45 беларуская
+46 български
+47 кыргызча
+48 қазақ тілі
+49 македонски
+50 монгол
+51 Русский
+52 српски (ћирилица)
+53 Українська
+54 ქართული
+55 հայերեն
+56 ‫עברית‬‎
+57 ‫اردو‬‎
+58 ‫العربية‬‎
+59 ‫فارسی‬‎
+60 አማርኛ
+61 नेपाली
+62 मराठी
+63 हिन्दी
+64 অসমীয়া
+65 বাংলা
+66 ਪੰਜਾਬੀ
+67 ગુજરાતી
+68 ଓଡ଼ିଆ
+69 தமிழ்
+70 తెలుగు
+71 ಕನ್ನಡ
+72 മലയാളം
+73 සිංහල
+74 ไทย
+75 ລາວ
+76 မြန်မာ
+77 ខ្មែរ
+78 한국어
+79 中文（香港）
+80 日本語
+81 简体中文
+82 繁體中文

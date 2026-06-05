@@ -1,0 +1,2 @@
+Alert Type :alert
+Alert message:clicked: quit

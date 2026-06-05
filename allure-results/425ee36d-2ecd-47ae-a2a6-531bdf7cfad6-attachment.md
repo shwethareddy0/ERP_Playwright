@@ -1,0 +1,1360 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: MouseOver.spec.ts >> Multiple actions
+- Location: tests/MouseOver.spec.ts:16:5
+
+# Error details
+
+```
+Test timeout of 30000ms exceeded.
+```
+
+```
+Error: locator.hover: Test timeout of 30000ms exceeded.
+Call log:
+  - waiting for getByText('#vl-flyout-nav > ul > li:nth-child(4) > a')
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - img
+  - img
+  - banner [ref=e5]:
+    - link "Skip to main content" [ref=e7] [cursor=pointer]:
+      - /url: "#mainContent"
+    - navigation [ref=e8]:
+      - generic [ref=e9]:
+        - generic [ref=e11]:
+          - text: Hi!
+          - link "Sign in" [ref=e12] [cursor=pointer]:
+            - /url: https://signin.ebay.com/ws/eBayISAPI.dll?SignIn&sgfl=gh&ru=https%3A%2F%2Fwww.ebay.com%2F
+          - generic [ref=e13]:
+            - text: or
+            - link "register" [ref=e14] [cursor=pointer]:
+              - /url: https://signup.ebay.com/pa/crte?ru=https%3A%2F%2Fwww.ebay.com%2F
+        - link "Deals" [ref=e16] [cursor=pointer]:
+          - /url: https://www.ebay.com/deals
+        - link "Brand Outlet" [ref=e18] [cursor=pointer]:
+          - /url: https://www.ebay.com/b/Brand-Outlet/bn_7115532402
+        - link "Gift Cards" [ref=e20] [cursor=pointer]:
+          - /url: https://www.ebay.com/giftcards
+        - link "Help & Contact" [ref=e22] [cursor=pointer]:
+          - /url: https://www.ebay.com/help/home
+      - generic [ref=e23]:
+        - link "Sell" [ref=e26] [cursor=pointer]:
+          - /url: https://www.ebay.com/sl/sell
+        - generic [ref=e27]:
+          - link "Watchlist" [ref=e28] [cursor=pointer]:
+            - /url: https://www.ebay.com/mye/myebay/watchlist
+            - generic [ref=e29]: Watchlist
+            - img
+          - button "Expand Watch List" [ref=e30]
+        - generic [ref=e31]:
+          - link "My eBay" [ref=e32] [cursor=pointer]:
+            - /url: https://www.ebay.com/mys/home?source=GBH
+            - generic [ref=e33]: My eBay
+            - img
+          - button "Expand My eBay" [ref=e34]
+        - button "Notifications" [ref=e37] [cursor=pointer]:
+          - img
+          - generic [ref=e38]: Notifications
+        - generic [ref=e40]:
+          - link "Your shopping cart contains 0 items" [ref=e41] [cursor=pointer]:
+            - /url: https://cart.ebay.com
+            - generic "Your shopping cart contains 0 items" [ref=e42]:
+              - img
+          - button "Expand Cart" [ref=e43]
+    - generic [ref=e44]:
+      - generic [ref=e45]:
+        - link "eBay Home" [ref=e46] [cursor=pointer]:
+          - /url: https://www.ebay.com
+          - img "eBay Home" [ref=e47]
+        - button "Shop by category" [ref=e55] [cursor=pointer]:
+          - generic [ref=e56]: Shop by category
+          - img
+      - generic [ref=e57]:
+        - status [ref=e58]
+        - generic [ref=e60]:
+          - generic [ref=e61]:
+            - combobox "Search for anything" [ref=e62]
+            - img
+          - combobox "Select a category for search" [ref=e63]:
+            - option "All Categories" [selected]
+            - option "Antiques"
+            - option "Art"
+            - option "Baby"
+            - option "Books"
+            - option "Business & Industrial"
+            - option "Cameras & Photo"
+            - option "Cell Phones & Accessories"
+            - option "Clothing, Shoes & Accessories"
+            - option "Coins & Paper Money"
+            - option "Collectibles"
+            - option "Computers/Tablets & Networking"
+            - option "Consumer Electronics"
+            - option "Crafts"
+            - option "Dolls & Bears"
+            - option "Movies & TV"
+            - option "eBay Motors"
+            - option "Entertainment Memorabilia"
+            - option "Gift Cards & Coupons"
+            - option "Health & Beauty"
+            - option "Home & Garden"
+            - option "Jewelry & Watches"
+            - option "Music"
+            - option "Musical Instruments & Gear"
+            - option "Pet Supplies"
+            - option "Pottery & Glass"
+            - option "Real Estate"
+            - option "Specialty Services"
+            - option "Sporting Goods"
+            - option "Sports Mem, Cards & Fan Shop"
+            - option "Stamps"
+            - option "Tickets & Experiences"
+            - option "Toys & Hobbies"
+            - option "Travel"
+            - option "Video Games & Consoles"
+            - option "Everything Else"
+        - generic [ref=e64]:
+          - button "Search" [ref=e65] [cursor=pointer]:
+            - generic [ref=e66]: Search
+          - link "Advanced" [ref=e67] [cursor=pointer]:
+            - /url: https://www.ebay.com/sch/ebayadvsearch
+  - main [ref=e68]:
+    - heading "Electronics, Cars, Fashion, Collectibles & More | eBay" [level=1] [ref=e69]
+    - generic [ref=e71]:
+      - list [ref=e75]:
+        - listitem [ref=e76] [cursor=pointer]:
+          - link "eBay Live" [ref=e77]:
+            - /url: https://www.ebay.com/ebaylive
+        - listitem [ref=e78] [cursor=pointer]:
+          - link "Saved" [ref=e79]:
+            - /url: https://www.ebay.com/mye/myebay/saved
+        - listitem [ref=e80] [cursor=pointer]:
+          - link "Motors" [ref=e81]:
+            - /url: https://www.ebay.com/b/Auto-Parts-and-Vehicles/6000/bn_1865334
+          - 'button "Expand: Motors" [ref=e82]'
+        - listitem [ref=e83] [cursor=pointer]:
+          - link "Electronics" [ref=e84]:
+            - /url: https://www.ebay.com/b/Electronics/bn_7000259124
+          - 'button "Expand: Electronics" [ref=e85]'
+        - listitem [ref=e86] [cursor=pointer]:
+          - link "Collectibles" [ref=e87]:
+            - /url: https://www.ebay.com/b/Collectibles-Art/bn_7000259855
+          - 'button "Expand: Collectibles" [ref=e88]'
+        - listitem [ref=e89] [cursor=pointer]:
+          - link "Home and garden" [ref=e90]:
+            - /url: https://www.ebay.com/b/Home-Garden/11700/bn_1853126
+          - 'button "Expand: Home and garden" [ref=e91]'
+        - listitem [ref=e92] [cursor=pointer]:
+          - link "Clothing, shoes and accessories" [ref=e93]:
+            - /url: https://www.ebay.com/b/Clothing-Shoes-Accessories/11450/bn_1852545
+          - 'button "Expand: Clothing, shoes and accessories" [ref=e94]'
+        - listitem [ref=e95] [cursor=pointer]:
+          - link "Toys" [ref=e96]:
+            - /url: https://www.ebay.com/b/Toys-Hobbies/220/bn_1865497
+          - 'button "Expand: Toys" [ref=e97]'
+        - listitem [ref=e98] [cursor=pointer]:
+          - link "Sporting goods" [ref=e99]:
+            - /url: https://www.ebay.com/b/Sporting-Goods/888/bn_1865031
+          - 'button "Expand: Sporting goods" [ref=e100]'
+        - listitem [ref=e101] [cursor=pointer]:
+          - link "Business and industrial" [ref=e102]:
+            - /url: https://www.ebay.com/b/Business-Industrial/12576/bn_1853744
+          - 'button "Expand: Business and industrial" [ref=e103]'
+        - listitem [ref=e104] [cursor=pointer]:
+          - generic [ref=e105]:
+            - text: More
+            - img
+          - 'button "Expand: More" [ref=e106]'
+      - generic [ref=e107]:
+        - group [ref=e108]:
+          - generic [ref=e109]:
+            - button "Previous Slide" [ref=e110] [cursor=pointer]:
+              - img
+            - list [ref=e112]:
+              - listitem [ref=e113]:
+                - complementary [ref=e114]:
+                  - generic [ref=e119]:
+                    - generic [ref=e120]:
+                      - heading [level=2] [ref=e121]: Get your order or your money back
+                      - paragraph [ref=e122]: Shop confidently with eBay Money Back Guarantee.
+                    - link [ref=e123] [cursor=pointer]:
+                      - /url: https://pages.ebay.com/ebay-money-back-guarantee/
+                      - text: Learn more
+              - listitem [ref=e124]:
+                - complementary [ref=e125]:
+                  - generic [ref=e130]:
+                    - generic [ref=e131]:
+                      - heading [level=2] [ref=e132]: Peace of mind for your next pair
+                      - paragraph [ref=e133]: Get sneakers verified by experts with Authenticity Guarantee.
+                    - link [ref=e134] [cursor=pointer]:
+                      - /url: https://www.ebay.com/e/fashion/sneakers-all-ag-020321
+                      - text: Shop kicks
+              - listitem [ref=e135]:
+                - complementary [ref=e136]:
+                  - generic [ref=e137]:
+                    - generic [ref=e138]:
+                      - heading [level=2] [ref=e139]: Up to 50% off men's denim
+                      - paragraph [ref=e140]: For at work or out on the town, save on your favorite brands.
+                      - link [ref=e141] [cursor=pointer]:
+                        - /url: https://www.ebay.com/e/fashion/top-denim-brands-for-him-061625
+                        - text: Shop now
+                    - img [ref=e143]
+              - listitem [ref=e144]:
+                - complementary [ref=e145]:
+                  - generic [ref=e146]:
+                    - generic [ref=e147]:
+                      - heading "Up to 60% off adidas" [level=2] [ref=e148]
+                      - paragraph [ref=e149]: Score big savings on shoes and clothing direct from the brand.
+                      - link "Shop now" [ref=e150] [cursor=pointer]:
+                        - /url: https://www.ebay.com/e/fashion/adidas-direct-from-brand-061625
+                    - img [ref=e152]
+            - button "Next Slide" [ref=e153] [cursor=pointer]:
+              - img
+            - button "Pause" [ref=e154] [cursor=pointer]:
+              - img
+        - list [ref=e156]:
+          - listitem [ref=e157]
+          - listitem [ref=e158]
+          - listitem [ref=e159]
+          - listitem [ref=e160]
+      - complementary "Iconic styles now streaming" [ref=e161]:
+        - generic [ref=e162]:
+          - generic [ref=e163]:
+            - heading "Iconic styles now streaming" [ref=e164] [cursor=pointer]
+            - paragraph [ref=e166]: Level up your look with must-have fashion on Live.
+          - link "Tune in" [ref=e167] [cursor=pointer]:
+            - /url: https://www.ebay.com/ebaylive/channels/l68DJtBAVZge4x4n
+      - generic [ref=e169]:
+        - generic [ref=e170]:
+          - generic [ref=e171]:
+            - link "eBay Live" [ref=e172] [cursor=pointer]:
+              - /url: https://www.ebay.com/ebaylive
+            - paragraph [ref=e173]: Tune in and shop curated experiences
+          - link "See all" [ref=e174] [cursor=pointer]:
+            - /url: https://www.ebay.com/ebaylive
+        - group [ref=e175]:
+          - generic [ref=e176]:
+            - button "Previous Slide" [disabled] [ref=e177]:
+              - img
+            - list [ref=e179]:
+              - listitem [ref=e180]:
+                - generic [ref=e181]:
+                  - generic [ref=e182]:
+                    - generic [ref=e183]:
+                      - generic [ref=e185]:
+                        - link "Saturday Night Memorabilia Bash!" [ref=e186] [cursor=pointer]:
+                          - /url: https://www.ebay.com/ebaylive/events/bgaI3q4eJdFTfMLF/stream
+                          - img "Saturday Night Memorabilia Bash!" [ref=e187]
+                        - button "Play video" [ref=e189]:
+                          - img
+                      - link "LIVE • 128 watching" [ref=e190] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/events/bgaI3q4eJdFTfMLF/stream
+                        - text: LIVE • 128
+                      - link "Event host avatar primetimesportsframing" [ref=e191] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/sellers/PtUIg1TaTki
+                        - img "Event host avatar" [ref=e193]
+                        - generic [ref=e194]: primetimesportsframing
+                    - link "View live event details" [ref=e195] [cursor=pointer]:
+                      - /url: https://www.ebay.com/ebaylive/events/bgaI3q4eJdFTfMLF/stream
+                  - link "Saturday Night Memorabilia Bash!" [ref=e198] [cursor=pointer]:
+                    - /url: https://www.ebay.com/ebaylive/events/bgaI3q4eJdFTfMLF/stream
+              - listitem [ref=e199]:
+                - generic [ref=e200]:
+                  - generic [ref=e201]:
+                    - generic [ref=e202]:
+                      - generic [ref=e204]:
+                        - link "$1 Starts! Rare Coins & Sudden Death Gold Vault w/ Ryan, Amy & Chris" [ref=e205] [cursor=pointer]:
+                          - /url: https://www.ebay.com/ebaylive/events/vYVBn5kBrryObekt/stream
+                          - img "$1 Starts! Rare Coins & Sudden Death Gold Vault w/ Ryan, Amy & Chris" [ref=e206]
+                        - button "Play video" [ref=e208]:
+                          - img
+                      - link "LIVE • 122 watching" [ref=e209] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/events/vYVBn5kBrryObekt/stream
+                        - text: LIVE • 122
+                      - link "Event host avatar GoldStandardAuction" [ref=e210] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/sellers/q_EImPfySam
+                        - img "Event host avatar" [ref=e212]
+                        - generic [ref=e213]: GoldStandardAuction
+                    - link "View live event details" [ref=e214] [cursor=pointer]:
+                      - /url: https://www.ebay.com/ebaylive/events/vYVBn5kBrryObekt/stream
+                  - link "$1 Starts! Rare Coins & Sudden Death Gold Vault w/ Ryan, Amy & Chris" [ref=e217] [cursor=pointer]:
+                    - /url: https://www.ebay.com/ebaylive/events/vYVBn5kBrryObekt/stream
+              - listitem [ref=e218]:
+                - generic [ref=e219]:
+                  - generic [ref=e220]:
+                    - generic [ref=e221]:
+                      - generic [ref=e223]:
+                        - link "💥$1 START HIGH END POKEMON SLABS & SINGLES💥W/PFOOTBALL" [ref=e224] [cursor=pointer]:
+                          - /url: https://www.ebay.com/ebaylive/events/NsLPArhfeVERBWcY/stream
+                          - img "💥$1 START HIGH END POKEMON SLABS & SINGLES💥W/PFOOTBALL" [ref=e225]
+                        - button "Play video" [ref=e227]:
+                          - img
+                      - link "LIVE • 117 watching" [ref=e228] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/events/NsLPArhfeVERBWcY/stream
+                        - text: LIVE • 117
+                      - link "Event host avatar pfootballpete4dhx" [ref=e229] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/sellers/2PJPVGriQf2
+                        - img "Event host avatar" [ref=e231]
+                        - generic [ref=e232]: pfootballpete4dhx
+                    - link "View live event details" [ref=e233] [cursor=pointer]:
+                      - /url: https://www.ebay.com/ebaylive/events/NsLPArhfeVERBWcY/stream
+                  - link "💥$1 START HIGH END POKEMON SLABS & SINGLES💥W/PFOOTBALL" [ref=e236] [cursor=pointer]:
+                    - /url: https://www.ebay.com/ebaylive/events/NsLPArhfeVERBWcY/stream
+              - listitem [ref=e237]:
+                - generic [ref=e238]:
+                  - generic [ref=e239]:
+                    - generic [ref=e240]:
+                      - generic [ref=e242]:
+                        - link "$1 Live Auction🔥Crystal Store Walk🏃Free Shipping✨Best Pick Here🎉" [ref=e243] [cursor=pointer]:
+                          - /url: https://www.ebay.com/ebaylive/events/BMsOmCesRi9dPMMd/stream
+                          - img "$1 Live Auction🔥Crystal Store Walk🏃Free Shipping✨Best Pick Here🎉" [ref=e244]
+                        - button "Play video" [ref=e246]:
+                          - img
+                      - link "LIVE • 86 watching" [ref=e247] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/events/BMsOmCesRi9dPMMd/stream
+                        - text: LIVE • 86
+                      - link "Event host avatar EarthCut Crystal" [ref=e248] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/sellers/dwh72w8krty
+                        - img "Event host avatar" [ref=e250]
+                        - generic [ref=e251]: EarthCut Crystal
+                    - link "View live event details" [ref=e252] [cursor=pointer]:
+                      - /url: https://www.ebay.com/ebaylive/events/BMsOmCesRi9dPMMd/stream
+                  - link "$1 Live Auction🔥Crystal Store Walk🏃Free Shipping✨Best Pick Here🎉" [ref=e255] [cursor=pointer]:
+                    - /url: https://www.ebay.com/ebaylive/events/BMsOmCesRi9dPMMd/stream
+              - listitem [ref=e256]:
+                - generic [ref=e257]:
+                  - generic [ref=e258]:
+                    - generic [ref=e259]:
+                      - generic [ref=e261]:
+                        - link [ref=e262] [cursor=pointer]:
+                          - /url: https://www.ebay.com/ebaylive/events/AZvnEUE9XiUzouwD/stream
+                          - img [ref=e263]
+                        - button [ref=e265]:
+                          - img
+                      - link [ref=e266] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/events/AZvnEUE9XiUzouwD/stream
+                        - text: LIVE • 70
+                      - link [ref=e267] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/sellers/rglUMyszRJq
+                        - img [ref=e269]
+                        - generic [ref=e270]: r_and_e_toolsandhome
+                    - link [ref=e271] [cursor=pointer]:
+                      - /url: https://www.ebay.com/ebaylive/events/AZvnEUE9XiUzouwD/stream
+                  - link [ref=e274] [cursor=pointer]:
+                    - /url: https://www.ebay.com/ebaylive/events/AZvnEUE9XiUzouwD/stream
+                    - text: $1 Milwaukee Tool Party!! 🎊 🎈 🎉
+              - listitem [ref=e275]:
+                - generic [ref=e276]:
+                  - generic [ref=e277]:
+                    - generic [ref=e278]:
+                      - generic [ref=e280]:
+                        - link [ref=e281] [cursor=pointer]:
+                          - /url: https://www.ebay.com/ebaylive/events/Alh7oIGpQVX8cwnP/stream
+                          - img [ref=e282]
+                        - button [ref=e284]:
+                          - img
+                      - link [ref=e285] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/events/Alh7oIGpQVX8cwnP/stream
+                        - text: LIVE • 71
+                      - link [ref=e286] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/sellers/6woenuteslm
+                        - img [ref=e288]
+                        - generic [ref=e289]: hemeisport
+                    - link [ref=e290] [cursor=pointer]:
+                      - /url: https://www.ebay.com/ebaylive/events/Alh7oIGpQVX8cwnP/stream
+                  - link [ref=e293] [cursor=pointer]:
+                    - /url: https://www.ebay.com/ebaylive/events/Alh7oIGpQVX8cwnP/stream
+                    - text: DENA🔥 Crazy $2 Start! Rare Healing Crystals Live Auction | Free Shipping
+              - listitem [ref=e294]:
+                - generic [ref=e295]:
+                  - generic [ref=e296]:
+                    - generic [ref=e297]:
+                      - generic [ref=e299]:
+                        - link [ref=e300] [cursor=pointer]:
+                          - /url: https://www.ebay.com/ebaylive/events/3LZP76JmNGlJ1QDo/stream
+                          - img [ref=e301]
+                        - button [ref=e303]:
+                          - img
+                      - link [ref=e304] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/events/3LZP76JmNGlJ1QDo/stream
+                        - text: LIVE • 60
+                      - link [ref=e305] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/sellers/kWT61XedR-G
+                        - img [ref=e307]
+                        - generic [ref=e308]: NKY Gold and Silver
+                    - link [ref=e309] [cursor=pointer]:
+                      - /url: https://www.ebay.com/ebaylive/events/3LZP76JmNGlJ1QDo/stream
+                  - link [ref=e312] [cursor=pointer]:
+                    - /url: https://www.ebay.com/ebaylive/events/3LZP76JmNGlJ1QDo/stream
+                    - text: Saturday Night
+              - listitem [ref=e313]:
+                - generic [ref=e314]:
+                  - generic [ref=e315]:
+                    - generic [ref=e316]:
+                      - generic [ref=e318]:
+                        - link [ref=e319] [cursor=pointer]:
+                          - /url: https://www.ebay.com/ebaylive/events/PT2TOnoRwqxxmjJL/stream
+                          - img [ref=e320]
+                        - button [ref=e322]:
+                          - img
+                      - link [ref=e323] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/events/PT2TOnoRwqxxmjJL/stream
+                        - text: LIVE • 66
+                      - link [ref=e324] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/sellers/W1-yk2PpR7G
+                        - img [ref=e326]
+                        - generic [ref=e327]: monagifts
+                    - link [ref=e328] [cursor=pointer]:
+                      - /url: https://www.ebay.com/ebaylive/events/PT2TOnoRwqxxmjJL/stream
+                  - link [ref=e331] [cursor=pointer]:
+                    - /url: https://www.ebay.com/ebaylive/events/PT2TOnoRwqxxmjJL/stream
+                    - text: $1 Start Auctions Brands Fragrances Creed & More Bangers 🔥5/30/26 7:00PM
+              - listitem [ref=e332]:
+                - generic [ref=e333]:
+                  - generic [ref=e334]:
+                    - generic [ref=e335]:
+                      - generic [ref=e337]:
+                        - link [ref=e338] [cursor=pointer]:
+                          - /url: https://www.ebay.com/ebaylive/events/K8MxbDBQhh3rmGiI/stream
+                          - img [ref=e339]
+                        - button [ref=e341]:
+                          - img
+                      - link [ref=e342] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/events/K8MxbDBQhh3rmGiI/stream
+                        - text: LIVE • 52
+                      - link [ref=e343] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/sellers/r0hunyvsq9m
+                        - img [ref=e345]
+                        - generic [ref=e346]: Ryans_cardhouse
+                    - link [ref=e347] [cursor=pointer]:
+                      - /url: https://www.ebay.com/ebaylive/events/K8MxbDBQhh3rmGiI/stream
+                  - link [ref=e350] [cursor=pointer]:
+                    - /url: https://www.ebay.com/ebaylive/events/K8MxbDBQhh3rmGiI/stream
+                    - text: $1 START XY + SUN & MOON ERA RIPS!!
+              - listitem [ref=e351]:
+                - generic [ref=e352]:
+                  - generic [ref=e353]:
+                    - generic [ref=e354]:
+                      - generic [ref=e356]:
+                        - link [ref=e357] [cursor=pointer]:
+                          - /url: https://www.ebay.com/ebaylive/events/ohj0SFCTTpjyUMcw/stream
+                          - img [ref=e358]
+                        - button [ref=e360]:
+                          - img
+                      - link [ref=e361] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/events/ohj0SFCTTpjyUMcw/stream
+                        - text: LIVE • 47
+                      - link [ref=e362] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/sellers/KrrUdJpgSMu
+                        - img [ref=e364]
+                        - generic [ref=e365]: Found Objects Collectibles
+                    - link [ref=e366] [cursor=pointer]:
+                      - /url: https://www.ebay.com/ebaylive/events/ohj0SFCTTpjyUMcw/stream
+                  - link [ref=e369] [cursor=pointer]:
+                    - /url: https://www.ebay.com/ebaylive/events/ohj0SFCTTpjyUMcw/stream
+                    - text: "FREE ABSOLUTE BATMAN #20 2ND PRINT W EVERY ORDER - UPCOMING NEW RELEASES"
+              - listitem [ref=e370]:
+                - generic [ref=e371]:
+                  - generic [ref=e372]:
+                    - generic [ref=e373]:
+                      - generic [ref=e375]:
+                        - link [ref=e376] [cursor=pointer]:
+                          - /url: https://www.ebay.com/ebaylive/events/Jws7Tj7tNKIrLtMM/stream
+                          - img [ref=e377]
+                        - button [ref=e379]:
+                          - img
+                      - link [ref=e380] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/events/Jws7Tj7tNKIrLtMM/stream
+                        - text: LIVE • 42
+                      - link [ref=e381] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/sellers/0stkntuiq8o
+                        - img [ref=e383]
+                        - generic [ref=e384]: purecrystalhub
+                    - link [ref=e385] [cursor=pointer]:
+                      - /url: https://www.ebay.com/ebaylive/events/Jws7Tj7tNKIrLtMM/stream
+                  - link [ref=e388] [cursor=pointer]:
+                    - /url: https://www.ebay.com/ebaylive/events/Jws7Tj7tNKIrLtMM/stream
+                    - text: "KLPR🌈 LIVE: Handmade Crystal Jewelry |💎Curated Collection | Free Shipping"
+              - listitem [ref=e389]:
+                - generic [ref=e390]:
+                  - generic [ref=e391]:
+                    - generic [ref=e392]:
+                      - generic [ref=e394]:
+                        - link [ref=e395] [cursor=pointer]:
+                          - /url: https://www.ebay.com/ebaylive/events/k6TlShpPRhKQFBFT/stream
+                          - img [ref=e396]
+                        - button [ref=e398]:
+                          - img
+                      - link [ref=e399] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/events/k6TlShpPRhKQFBFT/stream
+                        - text: LIVE • 39
+                      - link [ref=e400] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/sellers/wnTAZSEgTlu
+                        - img [ref=e402]
+                        - generic [ref=e403]: PCB HOBBY
+                    - link [ref=e404] [cursor=pointer]:
+                      - /url: https://www.ebay.com/ebaylive/events/k6TlShpPRhKQFBFT/stream
+                  - link [ref=e407] [cursor=pointer]:
+                    - /url: https://www.ebay.com/ebaylive/events/k6TlShpPRhKQFBFT/stream
+                    - text: COINS & CURRENCY WITH PCB HOBBY - FREE SHIPPING!! 5/30 B (PT. 2)
+              - listitem [ref=e408]:
+                - generic [ref=e409]:
+                  - generic [ref=e410]:
+                    - generic [ref=e411]:
+                      - generic [ref=e413]:
+                        - link [ref=e414] [cursor=pointer]:
+                          - /url: https://www.ebay.com/ebaylive/events/SJSJvbNINSOvpzGy/stream
+                          - img [ref=e415]
+                        - button [ref=e417]:
+                          - img
+                      - link [ref=e418] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/events/SJSJvbNINSOvpzGy/stream
+                        - text: LIVE • 24
+                      - link [ref=e419] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/sellers/2PJPVGriQf2
+                        - img [ref=e421]
+                        - generic [ref=e422]: pfootballpete4dhx
+                    - link [ref=e423] [cursor=pointer]:
+                      - /url: https://www.ebay.com/ebaylive/events/SJSJvbNINSOvpzGy/stream
+                  - link [ref=e426] [cursor=pointer]:
+                    - /url: https://www.ebay.com/ebaylive/events/SJSJvbNINSOvpzGy/stream
+                    - text: $1 Starts SINGLES, PACKS, REPACKS AND SLABS W/Friends!!! 5.31
+              - listitem [ref=e427]:
+                - generic [ref=e428]:
+                  - generic [ref=e429]:
+                    - generic [ref=e430]:
+                      - generic [ref=e432]:
+                        - link [ref=e433] [cursor=pointer]:
+                          - /url: https://www.ebay.com/ebaylive/events/VPKrfQsCXvkLQkKX/stream
+                          - img [ref=e434]
+                        - button [ref=e436]:
+                          - img
+                      - link [ref=e437] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/events/VPKrfQsCXvkLQkKX/stream
+                        - text: LIVE • 27
+                      - link [ref=e438] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/sellers/X15QjOlaQLi
+                        - img [ref=e440]
+                        - generic [ref=e441]: Blezsportscards
+                    - link [ref=e442] [cursor=pointer]:
+                      - /url: https://www.ebay.com/ebaylive/events/VPKrfQsCXvkLQkKX/stream
+                  - link [ref=e445] [cursor=pointer]:
+                    - /url: https://www.ebay.com/ebaylive/events/VPKrfQsCXvkLQkKX/stream
+                    - text: BLEZ ROCKETS REPACKS! *
+              - listitem [ref=e446]:
+                - generic [ref=e447]:
+                  - generic [ref=e448]:
+                    - generic [ref=e449]:
+                      - generic [ref=e451]:
+                        - link [ref=e452] [cursor=pointer]:
+                          - /url: https://www.ebay.com/ebaylive/events/Hv6JNb8aWa8lGetB/stream
+                          - img [ref=e453]
+                        - button [ref=e455]:
+                          - img
+                      - link [ref=e456] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/events/Hv6JNb8aWa8lGetB/stream
+                        - text: LIVE • 28
+                      - link [ref=e457] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/sellers/lvg7xttgtam
+                        - img [ref=e459]
+                        - generic [ref=e460]: crystalethereal
+                    - link [ref=e461] [cursor=pointer]:
+                      - /url: https://www.ebay.com/ebaylive/events/Hv6JNb8aWa8lGetB/stream
+                  - link [ref=e464] [cursor=pointer]:
+                    - /url: https://www.ebay.com/ebaylive/events/Hv6JNb8aWa8lGetB/stream
+                    - text: BCHG💖Live $2 Start Healing Crystal Auction | Rare Gemstones Free Shipping✨
+              - listitem [ref=e465]:
+                - generic [ref=e466]:
+                  - generic [ref=e467]:
+                    - generic [ref=e468]:
+                      - generic [ref=e470]:
+                        - link [ref=e471] [cursor=pointer]:
+                          - /url: https://www.ebay.com/ebaylive/events/4nOYTAufvgOTBXEt/stream
+                          - img [ref=e472]
+                        - button [ref=e474]:
+                          - img
+                      - link [ref=e475] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/events/4nOYTAufvgOTBXEt/stream
+                        - text: LIVE • 27
+                      - link [ref=e476] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/sellers/lertro4xscs
+                        - img [ref=e478]
+                        - generic [ref=e479]: OGJEWELERS
+                    - link [ref=e480] [cursor=pointer]:
+                      - /url: https://www.ebay.com/ebaylive/events/4nOYTAufvgOTBXEt/stream
+                  - link [ref=e483] [cursor=pointer]:
+                    - /url: https://www.ebay.com/ebaylive/events/4nOYTAufvgOTBXEt/stream
+                    - text: Live Auctions on 10K 14k Solid Gold, 925 Silver, Diamonds, Moissanite
+              - listitem [ref=e484]:
+                - generic [ref=e485]:
+                  - generic [ref=e486]:
+                    - generic [ref=e487]:
+                      - generic [ref=e489]:
+                        - link [ref=e490] [cursor=pointer]:
+                          - /url: https://www.ebay.com/ebaylive/events/G5azgWRo0jGoqnXz/stream
+                          - img [ref=e491]
+                        - button [ref=e493]:
+                          - img
+                      - link [ref=e494] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/events/G5azgWRo0jGoqnXz/stream
+                        - text: LIVE • 25
+                      - link [ref=e495] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/sellers/X15QjOlaQLi
+                        - img [ref=e497]
+                        - generic [ref=e498]: Blezsportscards
+                    - link [ref=e499] [cursor=pointer]:
+                      - /url: https://www.ebay.com/ebaylive/events/G5azgWRo0jGoqnXz/stream
+                  - link [ref=e502] [cursor=pointer]:
+                    - /url: https://www.ebay.com/ebaylive/events/G5azgWRo0jGoqnXz/stream
+                    - text: BOWMAN NBA SAPPHIRE WITH LOMBARDI !
+              - listitem [ref=e503]:
+                - generic [ref=e504]:
+                  - generic [ref=e505]:
+                    - generic [ref=e506]:
+                      - generic [ref=e508]:
+                        - link [ref=e509] [cursor=pointer]:
+                          - /url: https://www.ebay.com/ebaylive/events/pxtQLcygSgVoWOav/stream
+                          - img [ref=e510]
+                        - button [ref=e512]:
+                          - img
+                      - link [ref=e513] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/events/pxtQLcygSgVoWOav/stream
+                        - text: LIVE • 20
+                      - link [ref=e514] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/sellers/yquwoqtkt5m
+                        - img [ref=e516]
+                        - generic [ref=e517]: cardzncollectibles
+                    - link [ref=e518] [cursor=pointer]:
+                      - /url: https://www.ebay.com/ebaylive/events/pxtQLcygSgVoWOav/stream
+                  - link [ref=e521] [cursor=pointer]:
+                    - /url: https://www.ebay.com/ebaylive/events/pxtQLcygSgVoWOav/stream
+                    - text: Saturday night rips W/ Huntingdog!
+              - listitem [ref=e522]:
+                - generic [ref=e523]:
+                  - generic [ref=e524]:
+                    - generic [ref=e525]:
+                      - generic [ref=e527]:
+                        - link [ref=e528] [cursor=pointer]:
+                          - /url: https://www.ebay.com/ebaylive/events/e2cRdRNE2VVmgNA0/stream
+                          - img [ref=e529]
+                        - button [ref=e531]:
+                          - img
+                      - link [ref=e532] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/events/e2cRdRNE2VVmgNA0/stream
+                        - text: LIVE • 16
+                      - link [ref=e533] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/sellers/QjLR57BgT6u
+                        - img [ref=e535]
+                        - generic [ref=e536]: VALENTE SALES
+                    - link [ref=e537] [cursor=pointer]:
+                      - /url: https://www.ebay.com/ebaylive/events/e2cRdRNE2VVmgNA0/stream
+                  - link [ref=e540] [cursor=pointer]:
+                    - /url: https://www.ebay.com/ebaylive/events/e2cRdRNE2VVmgNA0/stream
+                    - text: Y - COPPER SHOW W/GSN
+              - listitem [ref=e541]:
+                - generic [ref=e542]:
+                  - generic [ref=e543]:
+                    - generic [ref=e544]:
+                      - generic [ref=e546]:
+                        - link [ref=e547] [cursor=pointer]:
+                          - /url: https://www.ebay.com/ebaylive/events/4ZJWh9NXNeYaVPCv/stream
+                          - img [ref=e548]
+                        - button [ref=e550]:
+                          - img
+                      - link [ref=e551] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/events/4ZJWh9NXNeYaVPCv/stream
+                        - text: LIVE • 10
+                      - link [ref=e552] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/sellers/ladgiuhesri
+                        - img [ref=e554]
+                        - generic [ref=e555]: Black Gold Sports Cards
+                    - link [ref=e556] [cursor=pointer]:
+                      - /url: https://www.ebay.com/ebaylive/events/4ZJWh9NXNeYaVPCv/stream
+                  - link [ref=e559] [cursor=pointer]:
+                    - /url: https://www.ebay.com/ebaylive/events/4ZJWh9NXNeYaVPCv/stream
+                    - text: HALF CASE COSMIC WITH CIARRA
+              - listitem [ref=e560]:
+                - generic [ref=e561]:
+                  - generic [ref=e562]:
+                    - generic [ref=e563]:
+                      - generic [ref=e565]:
+                        - link [ref=e566] [cursor=pointer]:
+                          - /url: https://www.ebay.com/ebaylive/events/2WRUw2dtwFI0ECIp/stream
+                          - img [ref=e567]
+                        - button [ref=e569]:
+                          - img
+                      - link [ref=e570] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/events/2WRUw2dtwFI0ECIp/stream
+                        - text: LIVE • 10
+                      - link [ref=e571] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/sellers/0stkntuiq8o
+                        - img [ref=e573]
+                        - generic [ref=e574]: purecrystalhub
+                    - link [ref=e575] [cursor=pointer]:
+                      - /url: https://www.ebay.com/ebaylive/events/2WRUw2dtwFI0ECIp/stream
+                  - link [ref=e578] [cursor=pointer]:
+                    - /url: https://www.ebay.com/ebaylive/events/2WRUw2dtwFI0ECIp/stream
+                    - text: XZOU💎LIVE Premium Gem Jewelry | Exquisite Rare Collection | Free Shipping✨
+              - listitem [ref=e579]:
+                - generic [ref=e580]:
+                  - generic [ref=e581]:
+                    - generic [ref=e582]:
+                      - generic [ref=e584]:
+                        - link [ref=e585] [cursor=pointer]:
+                          - /url: https://www.ebay.com/ebaylive/events/hCdK74wggT5L0v18/stream
+                          - img [ref=e586]
+                        - button [ref=e588]:
+                          - img
+                      - link [ref=e589] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/events/hCdK74wggT5L0v18/stream
+                        - text: LIVE • 24
+                      - link [ref=e590] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/sellers/rdgnistjtza
+                        - img [ref=e592]
+                        - generic [ref=e593]: Ever Luxe HK
+                    - link [ref=e594] [cursor=pointer]:
+                      - /url: https://www.ebay.com/ebaylive/events/hCdK74wggT5L0v18/stream
+                  - link [ref=e597] [cursor=pointer]:
+                    - /url: https://www.ebay.com/ebaylive/events/hCdK74wggT5L0v18/stream
+                    - text: Messsive sale and 1$ Acution for LV , Gucci and more Pre-Owned Luxury Bran
+              - listitem [ref=e598]:
+                - generic [ref=e599]:
+                  - generic [ref=e600]:
+                    - generic [ref=e601]:
+                      - generic [ref=e603]:
+                        - link [ref=e604] [cursor=pointer]:
+                          - /url: https://www.ebay.com/ebaylive/events/hnnF6cXsJASRGhOR/stream
+                          - img [ref=e605]
+                        - button [ref=e607]:
+                          - img
+                      - link [ref=e608] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/events/hnnF6cXsJASRGhOR/stream
+                        - text: LIVE • 14
+                      - link [ref=e609] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/sellers/lvg7xttgtam
+                        - img [ref=e611]
+                        - generic [ref=e612]: crystalethereal
+                    - link [ref=e613] [cursor=pointer]:
+                      - /url: https://www.ebay.com/ebaylive/events/hnnF6cXsJASRGhOR/stream
+                  - link [ref=e616] [cursor=pointer]:
+                    - /url: https://www.ebay.com/ebaylive/events/hnnF6cXsJASRGhOR/stream
+                    - text: "MYVW💜eBay Live: Bid From $2 | Premium Healing Crystals🎁 Free Shipping"
+              - listitem [ref=e617]:
+                - generic [ref=e618]:
+                  - generic [ref=e619]:
+                    - generic [ref=e620]:
+                      - generic [ref=e622]:
+                        - link [ref=e623] [cursor=pointer]:
+                          - /url: https://www.ebay.com/ebaylive/events/eWUHSkdQeGdqSdn5/stream
+                          - img [ref=e624]
+                        - button [ref=e626]:
+                          - img
+                      - link [ref=e627] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/events/eWUHSkdQeGdqSdn5/stream
+                        - text: LIVE • 15
+                      - link [ref=e628] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/sellers/nI_IdRZtRI-
+                        - img [ref=e630]
+                        - generic [ref=e631]: Diamond Level Collectibles
+                    - link [ref=e632] [cursor=pointer]:
+                      - /url: https://www.ebay.com/ebaylive/events/eWUHSkdQeGdqSdn5/stream
+                  - link [ref=e635] [cursor=pointer]:
+                    - /url: https://www.ebay.com/ebaylive/events/eWUHSkdQeGdqSdn5/stream
+                    - text: "BASEBALL ONLY SINGLES - SERIAL # - REFRACTORS - INSERTS MIXED YEARS"
+              - listitem [ref=e636]:
+                - generic [ref=e637]:
+                  - generic [ref=e638]:
+                    - generic [ref=e639]:
+                      - generic [ref=e641]:
+                        - link [ref=e642] [cursor=pointer]:
+                          - /url: https://www.ebay.com/ebaylive/events/TGip4XdnxDoh3TV7/stream
+                          - img [ref=e643]
+                        - button [ref=e645]:
+                          - img
+                      - link [ref=e646] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/events/TGip4XdnxDoh3TV7/stream
+                        - text: LIVE • 4
+                      - link [ref=e647] [cursor=pointer]:
+                        - /url: https://www.ebay.com/ebaylive/sellers/0x6xligesow
+                        - img [ref=e649]
+                        - generic [ref=e650]: Paradise Card Breaks
+                    - link [ref=e651] [cursor=pointer]:
+                      - /url: https://www.ebay.com/ebaylive/events/TGip4XdnxDoh3TV7/stream
+                  - link [ref=e654] [cursor=pointer]:
+                    - /url: https://www.ebay.com/ebaylive/events/TGip4XdnxDoh3TV7/stream
+                    - text: LAST SAPPHIRE NFL PYT & 2018/19 SGA/LUKA BRUNSON PERSYS W TANNER!
+            - button "Next Slide" [ref=e655]:
+              - img
+      - complementary "Tap into Dad's faves" [ref=e656]:
+        - heading "Tap into Dad's faves" [level=2] [ref=e657]
+        - group [ref=e658]:
+          - list [ref=e661]:
+            - listitem [ref=e662]:
+              - link "Tools" [ref=e663] [cursor=pointer]:
+                - /url: https://www.ebay.com/e/home-garden/26-us-fathers-day-tools
+                - generic [ref=e666]: Tools
+            - listitem [ref=e667]:
+              - link "Watches" [ref=e668] [cursor=pointer]:
+                - /url: https://www.ebay.com/e/fashion/fathers-day-gg-watches-052526
+                - generic [ref=e671]: Watches
+            - listitem [ref=e672]:
+              - link "Golf" [ref=e673] [cursor=pointer]:
+                - /url: https://www.ebay.com/e/sporting-goods/26-us-fathers-day-golf
+                - generic [ref=e676]: Golf
+            - listitem [ref=e677]:
+              - link "Pre-loved fashion" [ref=e678] [cursor=pointer]:
+                - /url: https://www.ebay.com/e/fashion/fathers-day-gg-mens-052526
+                - generic [ref=e681]: Pre-loved fashion
+            - listitem [ref=e682]:
+              - link "Fragrances" [ref=e683] [cursor=pointer]:
+                - /url: https://www.ebay.com/e/fashion/fathers-day-gg-fragrance-052526
+                - generic [ref=e686]: Fragrances
+            - listitem [ref=e687]:
+              - link "Tech" [ref=e688] [cursor=pointer]:
+                - /url: https://www.ebay.com/e/lifestyle-media/26-us-fathers-day-laptops-up-to-50-off
+                - generic [ref=e691]: Tech
+            - listitem [ref=e692]:
+              - link "Audio and video" [ref=e693] [cursor=pointer]:
+                - /url: https://www.ebay.com/e/_electronics/26-us-fathers-day-headphones
+                - generic [ref=e696]: Audio and video
+      - complementary [ref=e697]:
+        - generic [ref=e698]:
+          - generic [ref=e699]:
+            - heading "Up to 30% off gifts for Dad" [level=2] [ref=e700]
+            - paragraph [ref=e701]: Discover sporting goods, tech, and more he’ll love.
+            - link "Shop now" [ref=e702] [cursor=pointer]:
+              - /url: https://www.ebay.com/d/gifting
+          - img [ref=e704]
+      - complementary [ref=e705]:
+        - generic [ref=e706]:
+          - generic [ref=e707]:
+            - heading "Level up with our new Price Guide" [level=2] [ref=e708]
+            - paragraph [ref=e709]: Scan the code to get the latest pricing for your fave cards.
+            - link "Learn more" [ref=e710] [cursor=pointer]:
+              - /url: https://pages.ebay.com/price-guide/
+          - img [ref=e712]
+      - complementary [ref=e713]:
+        - generic [ref=e715]:
+          - generic [ref=e716]:
+            - heading "Today's Deals" [level=2] [ref=e718]
+            - generic [ref=e720]: All with free shipping
+          - group [ref=e721]:
+            - generic [ref=e722]:
+              - button "Previous Slide" [disabled] [ref=e723]:
+                - img
+              - list [ref=e725]:
+                - listitem [ref=e726]:
+                  - article [ref=e727]:
+                    - generic [ref=e728]:
+                      - button "Watchlist" [ref=e730] [cursor=pointer]:
+                        - generic [ref=e731]:
+                          - img
+                      - link "Apple iPhone 16 Pro Max 512GB Unlocked Very Good Condition $835.99 - Previous price $1,199.99 - opens in new window or tab" [ref=e732] [cursor=pointer]:
+                        - /url: https://www.ebay.com/itm/357558441418?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D1%26rkt%3D15%26itm%3D357558441418%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPAVPFRX22X8S96Q1HR
+                        - img "Apple iPhone 16 Pro Max 512GB Unlocked Very Good Condition $835.99 - Previous price $1,199.99 - opens in new window or tab" [ref=e733]
+                    - link "Apple iPhone 16 Pro Max 512GB Unlocked Very Good Condition $835.99 - Previous price $1,199.99 - opens in new window or tab" [ref=e736] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/357558441418?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D1%26rkt%3D15%26itm%3D357558441418%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPAVPFRX22X8S96Q1HR
+                      - generic [ref=e737]:
+                        - generic "Apple iPhone 16 Pro Max 512GB Unlocked Very Good Condition" [ref=e738]
+                        - generic [ref=e740]:
+                          - insertion [ref=e741]: $835.99
+                          - deletion [ref=e742]:
+                            - generic [ref=e743]: "- Previous price"
+                            - text: $1,199.99
+                      - generic [ref=e744]: "- opens in new window or tab"
+                - listitem [ref=e745]:
+                  - article [ref=e746]:
+                    - generic [ref=e747]:
+                      - button "Watchlist" [ref=e749] [cursor=pointer]:
+                        - generic [ref=e750]:
+                          - img
+                      - link "KitchenAid Refurbished 5.5 Quart Bowl-Lift Stand Mixer, RKSM55 $299.99 - Previous price $499.99 - opens in new window or tab" [ref=e751] [cursor=pointer]:
+                        - /url: https://www.ebay.com/itm/126448889446?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D2%26rkt%3D15%26itm%3D126448889446%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPS6WVAXH145MY75RF2
+                        - img "KitchenAid Refurbished 5.5 Quart Bowl-Lift Stand Mixer, RKSM55 $299.99 - Previous price $499.99 - opens in new window or tab" [ref=e752]
+                    - link "KitchenAid Refurbished 5.5 Quart Bowl-Lift Stand Mixer, RKSM55 $299.99 - Previous price $499.99 - opens in new window or tab" [ref=e755] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/126448889446?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D2%26rkt%3D15%26itm%3D126448889446%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPS6WVAXH145MY75RF2
+                      - generic [ref=e756]:
+                        - generic "KitchenAid Refurbished 5.5 Quart Bowl-Lift Stand Mixer, RKSM55" [ref=e757]
+                        - generic [ref=e759]:
+                          - insertion [ref=e760]: $299.99
+                          - deletion [ref=e761]:
+                            - generic [ref=e762]: "- Previous price"
+                            - text: $499.99
+                      - generic [ref=e763]: "- opens in new window or tab"
+                - listitem [ref=e764]:
+                  - article [ref=e765]:
+                    - generic [ref=e766]:
+                      - button "Watchlist" [ref=e768] [cursor=pointer]:
+                        - generic [ref=e769]:
+                          - img
+                      - link "CK ONE by Calvin Klein EDT unisex 6.7 oz / 6.8 oz New in Box $31.26 - Previous price $89.00 - opens in new window or tab" [ref=e770] [cursor=pointer]:
+                        - /url: https://www.ebay.com/itm/363475385604?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D3%26rkt%3D15%26itm%3D363475385604%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPS0KHN6VKYSHAWPNZA
+                        - img "CK ONE by Calvin Klein EDT unisex 6.7 oz / 6.8 oz New in Box $31.26 - Previous price $89.00 - opens in new window or tab" [ref=e771]
+                    - link "CK ONE by Calvin Klein EDT unisex 6.7 oz / 6.8 oz New in Box $31.26 - Previous price $89.00 - opens in new window or tab" [ref=e774] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/363475385604?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D3%26rkt%3D15%26itm%3D363475385604%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPS0KHN6VKYSHAWPNZA
+                      - generic [ref=e775]:
+                        - generic "CK ONE by Calvin Klein EDT unisex 6.7 oz / 6.8 oz New in Box" [ref=e776]
+                        - generic [ref=e778]:
+                          - insertion [ref=e779]: $31.26
+                          - deletion [ref=e780]:
+                            - generic [ref=e781]: "- Previous price"
+                            - text: $89.00
+                      - generic [ref=e782]: "- opens in new window or tab"
+                - listitem [ref=e783]:
+                  - article [ref=e784]:
+                    - generic [ref=e785]:
+                      - button "Watchlist" [ref=e787] [cursor=pointer]:
+                        - generic [ref=e788]:
+                          - img
+                      - link "Crocs Kids Baya Clogs $29.99 - Previous price $39.99 - opens in new window or tab" [ref=e789] [cursor=pointer]:
+                        - /url: https://www.ebay.com/itm/167815729577?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D4%26rkt%3D15%26itm%3D167815729577%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPSMA81XK0D92KHYEJB
+                        - img "Crocs Kids Baya Clogs $29.99 - Previous price $39.99 - opens in new window or tab" [ref=e790]
+                    - link "Crocs Kids Baya Clogs $29.99 - Previous price $39.99 - opens in new window or tab" [ref=e793] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/167815729577?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D4%26rkt%3D15%26itm%3D167815729577%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPSMA81XK0D92KHYEJB
+                      - generic [ref=e794]:
+                        - generic "Crocs Kids Baya Clogs" [ref=e795]
+                        - generic [ref=e797]:
+                          - insertion [ref=e798]: $29.99
+                          - deletion [ref=e799]:
+                            - generic [ref=e800]: "- Previous price"
+                            - text: $39.99
+                      - generic [ref=e801]: "- opens in new window or tab"
+                - listitem [ref=e802]:
+                  - article [ref=e803]:
+                    - generic [ref=e804]:
+                      - button [ref=e806] [cursor=pointer]:
+                        - generic [ref=e807]:
+                          - img
+                      - link [ref=e808] [cursor=pointer]:
+                        - /url: https://www.ebay.com/itm/186602316011?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D5%26rkt%3D15%26itm%3D186602316011%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPT63SEYVSMVPDX1YX2
+                        - img [ref=e809]
+                    - link [ref=e812] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/186602316011?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D5%26rkt%3D15%26itm%3D186602316011%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPT63SEYVSMVPDX1YX2
+                      - generic [ref=e813]:
+                        - generic [ref=e814]: Bose S1 Pro+ Portable Bluetooth Speaker System, Certified Refurbished
+                        - generic [ref=e816]: $549.00
+                      - generic [ref=e817]: "- opens in new window or tab"
+                - listitem [ref=e818]:
+                  - article [ref=e819]:
+                    - generic [ref=e820]:
+                      - button [ref=e822] [cursor=pointer]:
+                        - generic [ref=e823]:
+                          - img
+                      - link [ref=e824] [cursor=pointer]:
+                        - /url: https://www.ebay.com/itm/166802198704?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D6%26rkt%3D15%26itm%3D166802198704%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPTEKA8SMASNT5J4JV7
+                        - img [ref=e825]
+                    - link [ref=e828] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/166802198704?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D6%26rkt%3D15%26itm%3D166802198704%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPTEKA8SMASNT5J4JV7
+                      - generic [ref=e829]:
+                        - generic [ref=e830]: Seagate IronWolf Pro ST18000NE000 18TB 7200RPM SATA 6Gb/s 3.5" NAS Hard Drive
+                        - generic [ref=e832]: $499.99
+                      - generic [ref=e833]: "- opens in new window or tab"
+                - listitem [ref=e834]:
+                  - article [ref=e835]:
+                    - generic [ref=e836]:
+                      - button [ref=e838] [cursor=pointer]:
+                        - generic [ref=e839]:
+                          - img
+                      - link [ref=e840] [cursor=pointer]:
+                        - /url: https://www.ebay.com/itm/326849362968?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D7%26rkt%3D15%26itm%3D326849362968%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPTQS7ATSDR0E0F3VB3
+                        - img [ref=e841]
+                    - link [ref=e844] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/326849362968?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D7%26rkt%3D15%26itm%3D326849362968%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPTQS7ATSDR0E0F3VB3
+                      - generic [ref=e845]:
+                        - generic [ref=e846]: MSI Crosshair 18 HX AI A2XWGKG-012US 18" Gaming Laptop QHD U9-275HX 5070 1TB
+                        - generic [ref=e848]:
+                          - insertion [ref=e849]: $1,399.00
+                          - deletion [ref=e850]:
+                            - generic [ref=e851]: "- Previous price"
+                            - text: $1,699.00
+                      - generic [ref=e852]: "- opens in new window or tab"
+                - listitem [ref=e853]:
+                  - article [ref=e854]:
+                    - generic [ref=e855]:
+                      - button [ref=e857] [cursor=pointer]:
+                        - generic [ref=e858]:
+                          - img
+                      - link [ref=e859] [cursor=pointer]:
+                        - /url: https://www.ebay.com/itm/388524719327?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D8%26rkt%3D15%26itm%3D388524719327%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPT18GQ3FNW4GFYFCCE
+                        - img [ref=e860]
+                    - link [ref=e863] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/388524719327?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D8%26rkt%3D15%26itm%3D388524719327%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPT18GQ3FNW4GFYFCCE
+                      - generic [ref=e864]:
+                        - generic [ref=e865]: iRobot Roomba Combo i5+ Vacuum & Mop - Self-Emptying - Certified Refurbished!
+                        - generic [ref=e867]:
+                          - insertion [ref=e868]: $149.99
+                          - deletion [ref=e869]:
+                            - generic [ref=e870]: "- Previous price"
+                            - text: $399.99
+                      - generic [ref=e871]: "- opens in new window or tab"
+                - listitem [ref=e872]:
+                  - article [ref=e873]:
+                    - generic [ref=e874]:
+                      - button [ref=e876] [cursor=pointer]:
+                        - generic [ref=e877]:
+                          - img
+                      - link [ref=e878] [cursor=pointer]:
+                        - /url: https://www.ebay.com/itm/357600637044?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D9%26rkt%3D15%26itm%3D357600637044%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPTNH0PX3PG7B1CRNX6
+                        - img [ref=e879]
+                    - link [ref=e882] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/357600637044?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D9%26rkt%3D15%26itm%3D357600637044%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPTNH0PX3PG7B1CRNX6
+                      - generic [ref=e883]:
+                        - generic [ref=e884]: Samsung Galaxy S24 Ultra SM-S928U 256GB Unlocked Very Good Condition
+                        - generic [ref=e886]: $569.99
+                      - generic [ref=e887]: "- opens in new window or tab"
+                - listitem [ref=e888]:
+                  - article [ref=e889]:
+                    - generic [ref=e890]:
+                      - button [ref=e892] [cursor=pointer]:
+                        - generic [ref=e893]:
+                          - img
+                      - link [ref=e894] [cursor=pointer]:
+                        - /url: https://www.ebay.com/itm/205610185874?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D10%26rkt%3D15%26itm%3D205610185874%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPTVQ5KKMAGKQSY32ST
+                        - img [ref=e895]
+                    - link [ref=e898] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/205610185874?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D10%26rkt%3D15%26itm%3D205610185874%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPTVQ5KKMAGKQSY32ST
+                      - generic [ref=e899]:
+                        - generic [ref=e900]: Skip Hop All Season Car Seat Cover
+                        - generic [ref=e902]:
+                          - insertion [ref=e903]: $13.99
+                          - deletion [ref=e904]:
+                            - generic [ref=e905]: "- Previous price"
+                            - text: $39.99
+                      - generic [ref=e906]: "- opens in new window or tab"
+                - listitem [ref=e907]:
+                  - article [ref=e908]:
+                    - generic [ref=e909]:
+                      - button [ref=e911] [cursor=pointer]:
+                        - generic [ref=e912]:
+                          - img
+                      - link [ref=e913] [cursor=pointer]:
+                        - /url: https://www.ebay.com/itm/136617718063?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D11%26rkt%3D15%26itm%3D136617718063%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPTT4378HV4ZVJAJWK7
+                        - img [ref=e914]
+                    - link [ref=e917] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/136617718063?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D11%26rkt%3D15%26itm%3D136617718063%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPTT4378HV4ZVJAJWK7
+                      - generic [ref=e918]:
+                        - generic [ref=e919]: Apple Watch Series 11 42mm GPS Space Gray w Black Sport Band S/M MEQW4LW/A 2025
+                        - generic [ref=e921]:
+                          - insertion [ref=e922]: $249.99
+                          - deletion [ref=e923]:
+                            - generic [ref=e924]: "- Previous price"
+                            - text: $399.00
+                      - generic [ref=e925]: "- opens in new window or tab"
+                - listitem [ref=e926]:
+                  - article [ref=e927]:
+                    - generic [ref=e928]:
+                      - button [ref=e930] [cursor=pointer]:
+                        - generic [ref=e931]:
+                          - img
+                      - link [ref=e932] [cursor=pointer]:
+                        - /url: https://www.ebay.com/itm/335592840277?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D12%26rkt%3D15%26itm%3D335592840277%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPV9AA8RABGHXZ734BX
+                        - img [ref=e933]
+                    - link [ref=e936] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/335592840277?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D12%26rkt%3D15%26itm%3D335592840277%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPV9AA8RABGHXZ734BX
+                      - generic [ref=e937]:
+                        - generic [ref=e938]: Samsung The Freestyle Projector 2nd Gen with Gaming Hub - SP-LFF3CLAXXZA
+                        - generic [ref=e940]:
+                          - insertion [ref=e941]: $289.00
+                          - deletion [ref=e942]:
+                            - generic [ref=e943]: "- Previous price"
+                            - text: $899.99
+                      - generic [ref=e944]: "- opens in new window or tab"
+                - listitem [ref=e945]:
+                  - article [ref=e946]:
+                    - generic [ref=e947]:
+                      - button [ref=e949] [cursor=pointer]:
+                        - generic [ref=e950]:
+                          - img
+                      - link [ref=e951] [cursor=pointer]:
+                        - /url: https://www.ebay.com/itm/317118562978?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D13%26rkt%3D15%26itm%3D317118562978%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPVP8W0DNMXXX015PVB
+                        - img [ref=e952]
+                    - link [ref=e955] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/317118562978?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D13%26rkt%3D15%26itm%3D317118562978%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPVP8W0DNMXXX015PVB
+                      - generic [ref=e956]:
+                        - generic [ref=e957]: FIRMAN W03386F 3650W Remote Start Inverter Generator - Refurbished
+                        - generic [ref=e959]: $499.99
+                      - generic [ref=e960]: "- opens in new window or tab"
+                - listitem [ref=e961]:
+                  - article [ref=e962]:
+                    - generic [ref=e963]:
+                      - button [ref=e965] [cursor=pointer]:
+                        - generic [ref=e966]:
+                          - img
+                      - link [ref=e967] [cursor=pointer]:
+                        - /url: https://www.ebay.com/itm/306515942562?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D14%26rkt%3D15%26itm%3D306515942562%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPVN5P8YA3QZZBX9XEZ
+                        - img [ref=e968]
+                    - link [ref=e971] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/306515942562?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D14%26rkt%3D15%26itm%3D306515942562%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPVN5P8YA3QZZBX9XEZ
+                      - generic [ref=e972]:
+                        - generic [ref=e973]: ECO-WORTHY 10KW 48V Solar Hybrid Inverter 120V/220V Split Phase 200A Charger
+                        - generic [ref=e975]:
+                          - insertion [ref=e976]: $1,199.99
+                          - deletion [ref=e977]:
+                            - generic [ref=e978]: "- Previous price"
+                            - text: $1,499.99
+                      - generic [ref=e979]: "- opens in new window or tab"
+                - listitem [ref=e980]:
+                  - article [ref=e981]:
+                    - generic [ref=e982]:
+                      - button [ref=e984] [cursor=pointer]:
+                        - generic [ref=e985]:
+                          - img
+                      - link [ref=e986] [cursor=pointer]:
+                        - /url: https://www.ebay.com/itm/275572112112?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D15%26rkt%3D15%26itm%3D275572112112%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPVHW3932V7W428V9JP
+                        - img [ref=e987]
+                    - link [ref=e990] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/275572112112?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250416182756%26meid%3D254e183a0295491585560f58f62fd9e8%26pid%3D102690%26rk%3D15%26rkt%3D15%26itm%3D275572112112%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2%26tu%3D01KSYE7JPVHW3932V7W428V9JP
+                      - generic [ref=e991]:
+                        - generic [ref=e992]: Vince Camuto Virtu 4 Piece Gift Set Men 3.4 oz EDT, 3oz After Shave, Shower Gel
+                        - generic [ref=e994]: $39.95
+                      - generic [ref=e995]: "- opens in new window or tab"
+              - button "Next Slide" [ref=e996]:
+                - img
+    - button "Help, opens dialogs" [ref=e998] [cursor=pointer]:
+      - img [ref=e999]
+  - img [ref=e1002]
+  - contentinfo [ref=e1007]:
+    - generic [ref=e1008]:
+      - generic [ref=e1010]:
+        - heading "Buy" [level=3] [ref=e1011]:
+          - link "Buy" [ref=e1012] [cursor=pointer]:
+            - /url: https://www.ebay.com/n/all-categories
+        - list [ref=e1013]:
+          - listitem [ref=e1014]:
+            - link "Registration" [ref=e1015] [cursor=pointer]:
+              - /url: https://www.ebay.com/help/account/default/ebay-account?id=4188
+          - listitem [ref=e1016]:
+            - link "Bidding & buying help" [ref=e1017] [cursor=pointer]:
+              - /url: https://www.ebay.com/help/buying
+          - listitem [ref=e1018]:
+            - link "Stores" [ref=e1019] [cursor=pointer]:
+              - /url: https://www.ebay.com/b/Stores-HUB/bn_7004224522
+          - listitem [ref=e1020]:
+            - link "Creator Collections" [ref=e1021] [cursor=pointer]:
+              - /url: https://storefronts.ebay.com/
+          - listitem [ref=e1022]:
+            - link "eBay for Charity" [ref=e1023] [cursor=pointer]:
+              - /url: https://www.charity.ebay.com/
+          - listitem [ref=e1024]:
+            - link "Charity Shop" [ref=e1025] [cursor=pointer]:
+              - /url: https://www.ebay.com/b/Charity/bn_7114598164
+          - listitem [ref=e1026]:
+            - link "Seasonal Sales and events" [ref=e1027] [cursor=pointer]:
+              - /url: https://www.ebay.com/b/Sales-Events/bn_7115049177
+          - listitem [ref=e1028]:
+            - link "eBay Gift Cards" [ref=e1029] [cursor=pointer]:
+              - /url: https://www.ebay.com/giftcards
+      - generic [ref=e1030]:
+        - generic [ref=e1031]:
+          - heading "Sell" [level=3] [ref=e1032]:
+            - link "Sell" [ref=e1033] [cursor=pointer]:
+              - /url: https://www.ebay.com/sl/sell
+          - list [ref=e1034]:
+            - listitem [ref=e1035]:
+              - link "Start selling" [ref=e1036] [cursor=pointer]:
+                - /url: https://www.ebay.com/sl/sell
+            - listitem [ref=e1037]:
+              - link "How to sell" [ref=e1038] [cursor=pointer]:
+                - /url: https://pages.ebay.com/seller-center/get-started/selling-basics.html?utm_source=gf-learn-to-sell&utm_medium=onsite
+            - listitem [ref=e1039]:
+              - link "Business sellers" [ref=e1040] [cursor=pointer]:
+                - /url: https://pages.ebay.com/seller-center/listing-and-marketing/seller-hub.html
+            - listitem [ref=e1041]:
+              - link "Affiliates" [ref=e1042] [cursor=pointer]:
+                - /url: https://ambassador.ebay.com/
+        - generic [ref=e1043]:
+          - heading "Tools & apps" [level=3] [ref=e1044]
+          - list [ref=e1045]:
+            - listitem [ref=e1046]:
+              - link "Developers" [ref=e1047] [cursor=pointer]:
+                - /url: https://developer.ebay.com/
+            - listitem [ref=e1048]:
+              - link "Security center" [ref=e1049] [cursor=pointer]:
+                - /url: https://pages.ebay.com/securitycenter/index.html
+            - listitem [ref=e1050]:
+              - link "Site map" [ref=e1051] [cursor=pointer]:
+                - /url: https://pages.ebay.com/sitemap.html
+      - generic [ref=e1052]:
+        - generic [ref=e1053]:
+          - heading "eBay companies" [level=3] [ref=e1054]
+          - link "TCGplayer" [ref=e1056] [cursor=pointer]:
+            - /url: https://www.tcgplayer.com/
+        - generic [ref=e1057]:
+          - heading "Stay connected" [level=3] [ref=e1058]
+          - list [ref=e1059]:
+            - listitem [ref=e1060]:
+              - img
+              - link "Facebook" [ref=e1061] [cursor=pointer]:
+                - /url: https://www.facebook.com/ebay/
+            - listitem [ref=e1062]:
+              - img
+              - link "X (Twitter)" [ref=e1063] [cursor=pointer]:
+                - /url: https://twitter.com/eBay
+      - generic [ref=e1065]:
+        - heading "About eBay" [level=3] [ref=e1066]:
+          - link "About eBay" [ref=e1067] [cursor=pointer]:
+            - /url: https://www.ebayinc.com/
+        - list [ref=e1068]:
+          - listitem [ref=e1069]:
+            - link "Company info" [ref=e1070] [cursor=pointer]:
+              - /url: https://www.ebayinc.com/company/
+          - listitem [ref=e1071]:
+            - link "News" [ref=e1072] [cursor=pointer]:
+              - /url: https://www.ebayinc.com/stories/news/
+          - listitem [ref=e1073]:
+            - link "Deferred Prosecution Agreement with District of Massachusetts" [ref=e1074] [cursor=pointer]:
+              - /url: https://www.ebayinc.com/stories/press-room/#assets-settlements
+          - listitem [ref=e1075]:
+            - link "Investors" [ref=e1076] [cursor=pointer]:
+              - /url: https://investors.ebayinc.com/overview/default.aspx
+          - listitem [ref=e1077]:
+            - link "Careers" [ref=e1078] [cursor=pointer]:
+              - /url: https://careers.ebayinc.com/
+          - listitem [ref=e1079]:
+            - link "Diversity & Inclusion" [ref=e1080] [cursor=pointer]:
+              - /url: https://www.ebayinc.com/company/diversity-equity-inclusion/
+          - listitem [ref=e1081]:
+            - link "Global Impact" [ref=e1082] [cursor=pointer]:
+              - /url: https://www.ebayinc.com/impact/
+          - listitem [ref=e1083]:
+            - link "Government relations" [ref=e1084] [cursor=pointer]:
+              - /url: https://www.ebaymainstreet.com/
+          - listitem [ref=e1085]:
+            - link "Advertise with us" [ref=e1086] [cursor=pointer]:
+              - /url: https://www.ebay.com/sellercenter/growth/ebay-advertising
+          - listitem [ref=e1087]:
+            - link "Policies" [ref=e1088] [cursor=pointer]:
+              - /url: https://www.ebay.com/help/policies/default/ebays-rules-policies?id=4205
+          - listitem [ref=e1089]:
+            - link "Verified Rights Owner (VeRO) Program" [ref=e1090] [cursor=pointer]:
+              - /url: https://pages.ebay.com/vero/
+          - listitem [ref=e1091]:
+            - link "eCI Licenses" [ref=e1092] [cursor=pointer]:
+              - /url: https://pages.ebay.com/ebayCommerce/mtl.html
+          - listitem [ref=e1093]:
+            - link "Product Safety Tips" [ref=e1094] [cursor=pointer]:
+              - /url: https://pages.ebay.com/safetytips
+      - generic [ref=e1095]:
+        - generic [ref=e1096]:
+          - heading "Help & Contact" [level=3] [ref=e1097]:
+            - link "Help & Contact" [ref=e1098] [cursor=pointer]:
+              - /url: https://www.ebay.com/help/home
+          - list [ref=e1099]:
+            - listitem [ref=e1100]:
+              - link "Seller Center" [ref=e1101] [cursor=pointer]:
+                - /url: https://pages.ebay.com/seller-center/index.html?utm_source=gf&utm_medium=onsite
+            - listitem [ref=e1102]:
+              - link "Contact Us" [ref=e1103] [cursor=pointer]:
+                - /url: https://www.ebay.com/help/home
+            - listitem [ref=e1104]:
+              - link "eBay Returns" [ref=e1105] [cursor=pointer]:
+                - /url: https://pages.ebay.com/returns/
+            - listitem [ref=e1106]:
+              - link "eBay Money Back Guarantee" [ref=e1107] [cursor=pointer]:
+                - /url: https://pages.ebay.com/ebay-money-back-guarantee/
+        - generic [ref=e1108]:
+          - heading "Community" [level=3] [ref=e1109]:
+            - link "Community" [ref=e1110] [cursor=pointer]:
+              - /url: https://community.ebay.com/
+          - list [ref=e1111]:
+            - listitem [ref=e1112]:
+              - link "Announcements" [ref=e1113] [cursor=pointer]:
+                - /url: https://community.ebay.com/t5/Announcements/bg-p/Announcements
+            - listitem [ref=e1114]:
+              - link "eBay Community" [ref=e1115] [cursor=pointer]:
+                - /url: https://community.ebay.com/
+            - listitem [ref=e1116]:
+              - link "eBay for Business Podcast" [ref=e1117] [cursor=pointer]:
+                - /url: https://community.ebay.com/t5/Podcasts/ct-p/Podcasts
+        - generic [ref=e1118]:
+          - heading "eBay Sites" [level=3] [ref=e1119]
+          - list [ref=e1120]:
+            - listitem
+            - listitem [ref=e1121]:
+              - button "eBay Sites - United States - change site" [ref=e1123] [cursor=pointer]:
+                - generic [ref=e1125]: United States
+                - img
+    - generic [ref=e1126]:
+      - text: Copyright © 1995-2026 eBay Inc. All Rights Reserved.
+      - link "Accessibility" [ref=e1127] [cursor=pointer]:
+        - /url: https://www.ebayinc.com/accessibility/
+      - text: ","
+      - link "User Agreement" [ref=e1128] [cursor=pointer]:
+        - /url: https://www.ebay.com/help/policies/member-behaviour-policies/user-agreement?id=4259
+      - text: ","
+      - link "Privacy" [ref=e1129] [cursor=pointer]:
+        - /url: https://www.ebay.com/help/policies/member-behaviour-policies/user-privacy-notice-privacy-policy?id=4260
+      - text: ","
+      - link "Consumer Health Data" [ref=e1130] [cursor=pointer]:
+        - /url: https://www.ebayinc.com/company/privacy-center/privacy-notice/consumer-health-data-privacy-policy/
+      - text: ","
+      - link "Payments Terms of Use" [ref=e1131] [cursor=pointer]:
+        - /url: https://pages.ebay.com/payment/2.0/terms.html
+      - text: ","
+      - link "Cookies" [ref=e1132] [cursor=pointer]:
+        - /url: https://www.ebay.com/help/policies/member-behaviour-policies/ebay-cookie-notice?id=4267
+      - text: ","
+      - link "CA Privacy Notice" [ref=e1133] [cursor=pointer]:
+        - /url: https://www.ebayinc.com/company/privacy-center/privacy-notice/state-privacy-disclosures/#california
+      - text: ","
+      - link "Your Privacy Choices" [ref=e1134] [cursor=pointer]:
+        - /url: https://www.ebay.com/adchoice/ccpa
+      - text: and
+      - link "AdChoice" [ref=e1135] [cursor=pointer]:
+        - /url: https://www.ebay.com/adchoice
+        - text: AdChoice
+        - img
+  - paragraph [ref=e1137]
+  - img
+```
+
+# Test source
+
+```ts
+  1  | import test, { expect } from "@playwright/test";
+  2  | 
+  3  | test("handling Mouse over", async ({ page }) => {
+  4  |   await page.goto("https://www.spicejet.com/");
+  5  |   await page.waitForTimeout(3000);
+  6  |   //mouse hover to Add-ons
+  7  |   await page.getByText("Add-ons", { exact: true }).hover();
+  8  |   await page.waitForTimeout(3000);
+  9  |   //verify the Extra seat text
+  10 |   await expect(page.getByTestId("test-id-Extra Seat")).toBeVisible({
+  11 |     visible: true,
+  12 |   });
+  13 |   await page.waitForTimeout(3000);
+  14 | });
+  15 | 
+  16 | test("Multiple actions", async ({ page }) => {
+  17 |   await page.goto("https://www.ebay.com/");
+  18 |   await page.waitForTimeout(4000);
+  19 |   //Mouse hover to Elcectronics
+> 20 |   await page.getByText("#vl-flyout-nav > ul > li:nth-child(4) > a").hover();
+     |                                                                     ^ Error: locator.hover: Test timeout of 30000ms exceeded.
+  21 |   await page.waitForTimeout(3000);
+  22 |   await page.getByText("Cameras and photo").first().click();
+  23 |   console.log(await page.title());
+  24 |   await page.waitForTimeout(3000);
+  25 |   //click back button in browser
+  26 |   await page.goBack(); // go to previous page - navigation method
+  27 |   await page.waitForTimeout(3000);
+  28 |   await page.getByText("#vl-flyout-nav > ul > li:nth-child(8) > a").hover();
+  29 |   await page.getByText("LEGO", { exact: true }).nth(1).click();
+  30 |   console.log(await page.title());
+  31 |   await page.waitForTimeout(3000);
+  32 |   await page.goBack();
+  33 | });
+  34 | 
+```

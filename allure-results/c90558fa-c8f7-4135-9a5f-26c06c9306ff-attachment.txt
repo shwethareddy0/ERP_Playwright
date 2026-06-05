@@ -1,0 +1,3 @@
+Alert type:prompt
+Alert message:I am a JS prompt
+You entered: Priya

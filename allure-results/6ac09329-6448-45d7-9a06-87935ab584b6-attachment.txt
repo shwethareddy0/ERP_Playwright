@@ -1,0 +1,37 @@
+Number of Anchor links are 18
+Link name:: About
+Link Url:: https://about.google/?fg=1&utm_source=google-US&utm_medium=referral&utm_campaign=hp-header
+Link name:: Store
+Link Url:: https://store.google.com/US?utm_source=hp_header&utm_medium=google_ooo&utm_campaign=GS100042&hl=en-US
+Link name:: Gmail
+Link Url:: https://mail.google.com/mail/&ogbl
+Link name:: Images
+Link Url:: https://www.google.com/imghp?hl=en&ogbl
+Link name:: 
+Link Url:: https://www.google.com/intl/en/about/products
+Link name:: Sign in
+Link Url:: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/&ec=futura_exp_og_so_72776762_e
+Link name:: 
+Link Url:: https://www.google.com/webhp?hl=en&ictx=0&sa=X&ved=0ahUKEwiCiP6N_eKUAxUQHkQIHQJ7GVcQPAgE
+Link name:: Advertising
+Link Url:: https://www.google.com/intl/en_us/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1
+Link name:: Business
+Link Url:: https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1
+Link name::  How Search works 
+Link Url:: https://google.com/search/howsearchworks/?fg=1
+Link name:: Applying AI towards science and the environment
+Link Url:: https://ai.google/societal_impact/?utm_source=googlehpfooter&utm_medium=housepromos&utm_campaign=bottom-footer
+Link name:: Privacy
+Link Url:: https://policies.google.com/privacy?hl=en&fg=1
+Link name:: Terms
+Link Url:: https://policies.google.com/terms?hl=en&fg=1
+Link name:: Search settings
+Link Url:: https://www.google.com/preferences?hl=en&fg=1
+Link name:: Advanced search
+Link Url:: /advanced_search?hl=en&fg=1
+Link name:: Your data in Search
+Link Url:: /history/privacyadvisor/search/unauth?utm_source=googlemenu&fg=1&cctld=com
+Link name:: Search history
+Link Url:: /history/optout?hl=en&fg=1
+Link name:: Search help
+Link Url:: https://support.google.com/websearch/?p=ws_results_help&hl=en&fg=1
